@@ -7,6 +7,8 @@ and click a label to hear its pronunciation in Spanish.
 No accounts, no API keys, no npm install. Everything — illustration, audio, fonts
 and code — lives in this folder and works offline.
 
+**Live site:** <https://pchois.github.io/spanish-for-nancy/> — served by GitHub Pages from the `main` branch (root).
+
 ![Spanish for Nancy — explore view](preview.png)
 
 *Explora: the anatomical model with the selected part, its spotlight image, both labels, respelling, example and audio controls.*
