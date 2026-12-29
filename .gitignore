@@ -1,0 +1,8 @@
+# Local scratch / OS files
+_contact.html
+tools/*_preview*.html
+tools/*_preview*.png
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
