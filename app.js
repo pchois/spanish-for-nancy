@@ -583,7 +583,7 @@
         '</div>' +
         '<div class="practice-body">' +
           '<div class="quiz-top"><span>Pregunta ' + (q.index + 1) + ' de ' + q.questions.length + '</span><span class="score-pill">Aciertos ' + q.score + ' / ' + q.questions.length + '</span></div>' +
-          '<div class="quiz-progress" aria-hidden="true"><i style="width:' + progress + '%"></i></div>' +
+          '<div class="quiz-progress" aria-hidden="true"><i></i></div>' +
           '<p class="quiz-kicker">' + (enEs ? 'Inglés → Español' : 'Español → Inglés') + '</p>' +
           '<h2 class="quiz-question">' + prompt + '</h2>' +
           hear +
@@ -592,6 +592,8 @@
           action +
         '</div>' +
       '</div>';
+    const progressBar = els.practiceView.querySelector('.quiz-progress i');
+    if (progressBar) progressBar.style.width = progress + '%';
     applySpeakingUi();
   }
 

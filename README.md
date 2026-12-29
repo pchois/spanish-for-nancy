@@ -42,15 +42,16 @@ and code — lives in this folder and works offline.
 ## Run it
 
 **The quickest way (Windows):** double-click `start.bat` in this folder. It starts a
-tiny local server and opens <http://localhost:5180> in your browser. Keep the
-black window open while you use the app; close it when you are done.
+tiny local server — bound to `127.0.0.1`, so only this computer can reach it — and opens
+<http://localhost:5180> in your browser. Keep the black window open while you use the app;
+close it when you are done.
 
 **Or run it by hand** — open Command Prompt, paste these lines, then visit
 <http://localhost:5180>:
 
 ```bat
 cd /d "C:\Users\pablo\Documents\Spanish for Nancy"
-python -m http.server 5180
+python -m http.server 5180 --bind 127.0.0.1
 ```
 
 You can also double-click `index.html` to open the app directly from the file;
@@ -193,6 +194,13 @@ syllables separated by dots. The audio uses *Salomé*, a Colombian Spanish neura
 voice (es-CO); tips mention where Spain or Mexico differ (*z* / *c* as «th», *ll* variations).
 Audio was generated for personal study use with `edge-tts`; no Microsoft key
 is required at runtime because the MP3s are stored locally.
+
+## Privacy & security
+
+- **Nothing about you is stored or sent.** No cookies, localStorage, accounts, analytics or third-party requests; search text and quiz answers live in memory only. Fonts, audio and illustrations are bundled locally.
+- **The local launcher is local-only.** `start.bat` binds Python's server to `127.0.0.1`, so it is reachable only from this computer — not from other devices on your network.
+- **Strict CSP + no-referrer.** `index.html` carries a meta Content-Security-Policy that allows only the site's own scripts, styles, images, fonts and audio, blocks all network connections, frames and plugins, and sets `Referrer-Policy: no-referrer`. GitHub Pages serves the live site over HTTPS only.
+- **Shared origin note.** This site shares `pchois.github.io` with Area Study Builder; browser storage is per-origin. Spanish for Nancy stores nothing, but keep every project on that origin free of untrusted scripts.
 
 ## Credits
 
